@@ -49,3 +49,5 @@ We will add resiliance to a factory fail by adding a retry and a backoff to fact
 | Write a runbook entry: on factory errors, check Factory Logs for the `reportUrl` and follow the vendor's reporting process. | Sam Grigg | 2026-12-04 | Open |
 | Add retry with exponential backoff to pizza factory calls so short-lived vendor failures don't immediately fail customer orders. | Sam Grigg | 2026-12-09 | Open |
 | Add an order status (pending → fulfilled / failed) so orders rejected by the factory aren't stored as completed orders. | Sam Grigg | 2026-12-09 | Open |
+
+![Grafana Screenshot](<Screenshot 2026-12-02 145218.png>)
